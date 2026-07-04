@@ -1,5 +1,5 @@
 <h1 align="center">Hello, World! 👋</h1>
-<h3 align="center">A passionate Software Engineer</h3>
+<h3 align="center">A passionate Cyber Security Analyst</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/built%20with-Windsurf-2b90d9?style=flat-square&logo=windsurf&logoColor=white" />
@@ -12,10 +12,10 @@
 </p>
 
 - 🕊️ I'm currently Freelancing 💼
-- 🌱 I'm currently learning: Data Structures & Algorithms 🐦
+- 🌱 I'm currently learning: Networking and Pen Testing 🐦
 - 📝 I regularly write articles on: Dev.to 📖
-- 💬 How to reach me: your-email@example.com 👋
-- ⚡ Fun fact: I want to travel to UK 😄
+- 💬 How to reach me: Areebaabdulaleem76@gmail.com 👋
+- ⚡ Fun fact: I want to travel the world 😄
 
 <br>
 
